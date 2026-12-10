@@ -1,0 +1,1022 @@
+{
+ "algo": "sha256",
+ "catalogs": {
+  "app/catalog.json": {
+   "count": 167,
+   "sha256": "639f26ae19f953226ecf72cdc32801962abacf3742705167070ece798622c4c6"
+  },
+  "app/catalog.v2.json": {
+   "count": 167,
+   "sha256": "73db6ec45f90befac66e5ce3b78ed1cfaad674bb8da8b078f72a8988edf93e75"
+  }
+ },
+ "generated_at": "2026-12-10T11:37:44Z",
+ "items": [
+  {
+   "catalog": "app/catalog.v2.json",
+   "file": "apk/technolobia-store.apk",
+   "file_sha256": "5fa612d30178f089505895cebc7af7a7131004ef9ac23a7330caf34e605bf081",
+   "name": "متجر تكنولوبيا",
+   "page": "app/technolobia.html",
+   "sha256": "9c3b0a2f337f42b42fcfca5213b806e2ce880153a6f45ef2ffac3963567c2c32"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Seal",
+   "page": "app/seal.html",
+   "sha256": "cce52c4d1bc1599350b33e9ed19a2e3cb00628ca8165f300cc5b282f8a09862e"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "LibreTube",
+   "page": "app/libretube.html",
+   "sha256": "8ae6feba01a917464e59814b0db3ee92970edd5fcff2a3f92f6c33f6f7af5a81"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Grayjay",
+   "page": "app/grayjay.html",
+   "sha256": "37aac7a2aa50451716ecdb424ab4ad177dc36d74c0aed1363d4fc8ead944d5dd"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Feeder",
+   "page": "app/feeder.html",
+   "sha256": "49758438c6c46764c36730b079a2128e354bdc940238857e485be4b1ebed9ddc"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Material Files",
+   "page": "app/material-files.html",
+   "sha256": "a57de6233570eaff624aaac32035f9d6661014fc4a3047bff0d39b1d61537753"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Aves Libre",
+   "page": "app/aves-libre.html",
+   "sha256": "3d05e32ad93ae54663509eb006355a398b2773baae259f1965c02f66abc7e581"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "NewPipe",
+   "page": "app/newpipe.html",
+   "sha256": "0c0501189333145803523d7260199826bef9d0db649e15a488630329f886742b"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "F-Droid",
+   "page": "app/f-droid.html",
+   "sha256": "e0dbea370c407dada4488ac45dcb35d8f0f7050147feae86ab28fdc84cfdf5c3"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "LocalSend",
+   "page": "app/localsend.html",
+   "sha256": "657fad633ca9ed9d3a5400d7db1ca8c0aacd916b41e313ea7345179cad1cc0a2"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "KDE Connect",
+   "page": "app/kde-connect.html",
+   "sha256": "d88a9640a2515b5a85df36d8eb0189d927969bc8b8549946476aa280e213ce1b"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Bitwarden",
+   "page": "app/bitwarden.html",
+   "sha256": "eed24d1fe95819fe995f5e389449b8c884748adb9d55f6018a0acc9103a6f78c"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Aegis Authenticator",
+   "page": "app/aegis-authenticator.html",
+   "sha256": "590f08282c9d8bd3137a40f642728f1eaee5a4e6214bb71bcdbf6d85c5fc87d3"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Signal",
+   "page": "app/signal.html",
+   "sha256": "c2c888f12be81158d5cd42b25b943cdb3f58ec8c580da2e3fc8a1c9a78384154"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Element",
+   "page": "app/element.html",
+   "sha256": "4ce3e579dbcb2d249ceec1b9ca34de73712dc549d16601b7d1fb8a03ec583c7f"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Organic Maps",
+   "page": "app/organic-maps.html",
+   "sha256": "1c21a2c1c0b85deab3251322731a9d99047ce9eee34c36ab20ef8c91474e3b49"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Termux",
+   "page": "app/termux.html",
+   "sha256": "373fad1e65eb181c88faf268cc0fc2c6f6771550d40c051c6c9e74e692ce301a"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "VLC",
+   "page": "app/vlc.html",
+   "sha256": "41f96b1df53b5ebedf0dcf64e6262629480edeb1c8dbe7d50c71133587af0e44"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Firefox",
+   "page": "app/firefox.html",
+   "sha256": "2c40d48c55674cbc0037b5106231e2e88777e38d2d23a06a5687a7aaa6292e0b"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Joplin",
+   "page": "app/joplin.html",
+   "sha256": "49d37c6537489cc2b8429a09efe25a02f208c5e4b5ba7f7c353901cf1866a357"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "LibreOffice",
+   "page": "app/libreoffice.html",
+   "sha256": "ee08eb04b0425c2c7ab15c5ad79e4a4e335257671e27388f30028a504d51f0d6"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "OnlyOffice Desktop",
+   "page": "app/onlyoffice-desktop.html",
+   "sha256": "ff177207222368de53ffa6a659316288261d82edf50897f6ab87793ebad5a7bc"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "GIMP",
+   "page": "app/gimp.html",
+   "sha256": "34f7b4f757ffb4c153c9c94598817e3bd999f365474abaf4894585e5cd18a559"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Krita",
+   "page": "app/krita.html",
+   "sha256": "31a799d8dc31638fafbc9d1d9906ba5a1f95e247a6dc913b1fab755a98fa1676"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Inkscape",
+   "page": "app/inkscape.html",
+   "sha256": "a119c7506e96baecc0ad5edcb58302e4a1ab07368d464258341f27b77cfe7a90"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Blender",
+   "page": "app/blender.html",
+   "sha256": "f46e1730f0ab82581c31da70698bc1b598af68151dd731a1c7ed449097d18b30"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "OBS Studio",
+   "page": "app/obs-studio.html",
+   "sha256": "fe094ba63d64e43bff17265caff31b951e9599d64cded1d6dfbc8c3e468dad7a"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Kdenlive",
+   "page": "app/kdenlive.html",
+   "sha256": "e7391e59ab6fec014e570a0f2db70a2152082326a809d07fdafbd1f009c4373a"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Audacity",
+   "page": "app/audacity.html",
+   "sha256": "6ce31c82ddfda70ed1bfa98ed50685389f286739f65d02b5db24fa292723d86a"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "HandBrake",
+   "page": "app/handbrake.html",
+   "sha256": "8e80416268115ac2249e7ff9fa509ef898f9f6d6eb2425f6dea9d6b226848334"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "7-Zip",
+   "page": "app/7-zip.html",
+   "sha256": "460c289b9ab35218c95a1cad616c2dc0b8fed41512abbef1127009ae22963455"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "qBittorrent",
+   "page": "app/qbittorrent.html",
+   "sha256": "9617363a5a88817bbc7f7f5bfba8566ee3f120ee4b78f3d77635ef5784b68cee"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Notepad++",
+   "page": "app/notepad.html",
+   "sha256": "6fbe441de37ed4fd7312431263b7183333ff8847de74096735d7862bc7085bcc"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "VSCodium",
+   "page": "app/vscodium.html",
+   "sha256": "2cabdcf00f8233a0d957cfe1fe06f658c81fba4b2a3c4a037af60e965aed839a"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Git",
+   "page": "app/git.html",
+   "sha256": "ef85cf6694d0e0df291c5d3447f9b2eea2d4d3454d2f2fbfd5a958fc14d61377"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Ollama",
+   "page": "app/ollama.html",
+   "sha256": "122f99941e11f5be5c45c913389986495be1f2d391f207488a6dbe5e865e917d"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Jan",
+   "page": "app/jan.html",
+   "sha256": "f81cef4800ccf577c44020e53b0cca167f911c002c1d48a7673be73241a9b959"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "PowerToys",
+   "page": "app/powertoys.html",
+   "sha256": "da95b392d0bb31f5195b4b8c57b00e9c3a9ecd81cf7908f89326d51c00b37a01"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Flameshot",
+   "page": "app/flameshot.html",
+   "sha256": "04cbdcf4c365116d56a1d56e174e7829206738e0b9d36f4afe75eafec39c9e13"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Rectangle",
+   "page": "app/rectangle.html",
+   "sha256": "baf9bfcab718685c72e6ba987316196e4a8b91ead616d933a0293728e1d5b9df"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "IINA",
+   "page": "app/iina.html",
+   "sha256": "ca1f59fafd882bb6fc47dd138bead5167f7e9f203b6c41eb48d5ec1635dbbc12"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Stats",
+   "page": "app/stats.html",
+   "sha256": "7694632a543a0ca359bd5d5c1a96a7b134c11c1431656353b1df60c7f5937167"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Ubuntu",
+   "page": "app/ubuntu.html",
+   "sha256": "a0a7eaa8eb6ea6381cacc56649d72fef1a277ac70f436f7c80c2bb4fdf3edae8"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Linux Mint",
+   "page": "app/linux-mint.html",
+   "sha256": "55b2749544eeb238323b525bb2a053593e80f7f1f76703c3f3c96e975212beb2"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Wikipedia",
+   "page": "app/wikipedia.html",
+   "sha256": "5a775c630038d068a3d1a2e40c0d93c084303d9a3035389bae53caac20974d68"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Mastodon",
+   "page": "app/mastodon.html",
+   "sha256": "f5c8f360ed3c541359882f939c3bf0ca8f12f6fc0ebf12ef986ac1d23434c507"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Proton Mail",
+   "page": "app/proton-mail.html",
+   "sha256": "838d047b1cf07116a988c772201ebb333586cee786c32a578d1853086da9b57e"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Nextcloud",
+   "page": "app/nextcloud.html",
+   "sha256": "1827b7b1b28d8cf4c50bc8e10355c92cabe59a116f7ed483ec008e9840d48c35"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Syncthing",
+   "page": "app/syncthing.html",
+   "sha256": "561399e5019769f9396760e9bc469b91a6f46ebc47d3b3f4965f5ea37e1be15a"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Fennec F-Droid",
+   "page": "app/fennec-f-droid.html",
+   "sha256": "d5250d365b43951bc17869f50655d8404bcf4772336ad3836ab12b29d4f7d3ef"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Brave",
+   "page": "app/brave.html",
+   "sha256": "cae5ddc2a361a26f28fc4712f138f8099441eeea4af983fbb829eea52cee1665"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Tor Browser",
+   "page": "app/tor-browser.html",
+   "sha256": "e0f57243db8bb5ab8eb1bb593c7c7b52e7a832dd4008dae0a4bc3ecff153cb43"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Thunderbird",
+   "page": "app/thunderbird.html",
+   "sha256": "3bf2d794bcd83f0958ea63cd0441069d66c49a4618f43a86ca4ae8a8161362fb"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Logseq",
+   "page": "app/logseq.html",
+   "sha256": "9d08f15b25b5658a5306774daa56697c481b5b40f1ca680a0d3e6ea091c46bfc"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "AppFlowy",
+   "page": "app/appflowy.html",
+   "sha256": "3a496e604a67df5de33270b73d716a72932ae8d36136a9d7658025cdba157f07"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Standard Notes",
+   "page": "app/standard-notes.html",
+   "sha256": "6119ef31bcdd776bc2c2dbab96db68a07aeb443b5e348663087ed75d3f1bb5e4"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Fossify Gallery",
+   "page": "app/fossify-gallery.html",
+   "sha256": "595f2a9f07958423ad87e2ea08528fe43c2106f18c10c5f40557774bb5a02035"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Librera Reader",
+   "page": "app/librera-reader.html",
+   "sha256": "45a10b84b8e4775b9bcd1a085852f62c3d8082c5fe4f0798d77925ab5a95a966"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "KOReader",
+   "page": "app/koreader.html",
+   "sha256": "d1af2dfd3ee3af7e98f457d003ef544a21ad2ea8b7b266fd02680cb9346f2192"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Calibre",
+   "page": "app/calibre.html",
+   "sha256": "7522dcd6339be6bb4d56c411504731276f8279fdd7e28ee07a9adc3745b16be0"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Anki",
+   "page": "app/anki.html",
+   "sha256": "f58b193963395b66075bad7881b98eb884728f42614d507776a967e8a499a032"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Kiwix",
+   "page": "app/kiwix.html",
+   "sha256": "4329882238ae58d4d5828f59873c15183827204de671f3327673fcc8eee8ac9b"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Tachiyomi / Mihon",
+   "page": "app/tachiyomi-mihon.html",
+   "sha256": "82619f4856de9f6ab7b93690c739a691f4ce53cc3f0e369d8b7c64336ac4a39a"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "AntennaPod",
+   "page": "app/antennapod.html",
+   "sha256": "d4ef1ae436e2c830b2ee1992e5a0b1d4c56c9ea4ede88ea97b0eaf8c24c9879d"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Jellyfin",
+   "page": "app/jellyfin.html",
+   "sha256": "8c8166b637061e5ba987866d3c5cdf5ccf4ec945904a39d115e3e6dcbfdfdf85"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "mpv",
+   "page": "app/mpv.html",
+   "sha256": "beb4c28e90dc4fbb2f9d91763a902a34e2ed4652bb460005a158c81aec03ada3"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "yt-dlp",
+   "page": "app/yt-dlp.html",
+   "sha256": "a0e3ba549c527dffa5debecae435992b0bf37de9d1d5d53d9985efa850403fad"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "ShareX",
+   "page": "app/sharex.html",
+   "sha256": "581f1d1e178f2a851e0adf2e42b4d95da2571740348819dd3bf633cfc81a3be2"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Files (Files Community)",
+   "page": "app/files-files-community.html",
+   "sha256": "b244b9c5e9fa168fdb3788e6263d63fe698bd4da2fa2ab891f4e91ee85a9cc91"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Greenshot",
+   "page": "app/greenshot.html",
+   "sha256": "860ab8de8cb41d1c067c540018d3157303b390cafc873d634fba8477d90fe40c"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Rufus",
+   "page": "app/rufus.html",
+   "sha256": "0def17baf248afa71a8c9e52657ca43768d32fa518358b992b09f76e6d5ab977"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "balenaEtcher",
+   "page": "app/balenaetcher.html",
+   "sha256": "3925043f2c9ee782ac83c78e79f337271714f30fd9d5c2aa8aac3220ab31aa4b"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Ventoy",
+   "page": "app/ventoy.html",
+   "sha256": "e1ff7b2ab1975ead2db4d5079b4cdfa5ad59e9a88be783a1641b7bcb3e996d2b"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "VirtualBox",
+   "page": "app/virtualbox.html",
+   "sha256": "974815f01c4deca4a4fa84e3216a8debae80af57a98f24efbbb038bce6580dfe"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Wireshark",
+   "page": "app/wireshark.html",
+   "sha256": "ce8849f00a141bf39969d191baa8dd53a69f314b3954d77bd0c3a5d7f559b679"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "KeePassXC",
+   "page": "app/keepassxc.html",
+   "sha256": "00b2394cc75ae507f5f2b66c0a352655451672da860210b25731231f1b7f3ff2"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Cryptomator",
+   "page": "app/cryptomator.html",
+   "sha256": "c0a37084d829b3a3e2c59dbb23623b087f6f4bc19c20f8df2d35d1f8862cfbb1"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "VeraCrypt",
+   "page": "app/veracrypt.html",
+   "sha256": "8a582ac8f4eb81f7e26c6137820a5e858e9857113dc83a61a14aa3da3f2e3d28"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "WireGuard",
+   "page": "app/wireguard.html",
+   "sha256": "a14f2b4a95a793e55de43385199472c25afba6bd30f077c9cde8c162e58326d8"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Netbird",
+   "page": "app/netbird.html",
+   "sha256": "4b14f4c1d0a0ea8c70b23309e065af6c32779d678b1cdbc011c5fc2d644d052a"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Blokada",
+   "page": "app/blokada.html",
+   "sha256": "94d7ef3ac160b4c0dad9822914215f89bf2fd0cad236c438c7f704cca0bffbf3"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "AdAway",
+   "page": "app/adaway.html",
+   "sha256": "b25e06298496636dcb79f3535acb13c1b0dc583164b7aeecf2bbf55db48fb8b9"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "uBlock Origin",
+   "page": "app/ublock-origin.html",
+   "sha256": "c39dea1839c9aa4ff26c2939a2f6ba2bbf42e9fe03b9042b0bc778a288e91b47"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Godot Engine",
+   "page": "app/godot-engine.html",
+   "sha256": "4af3aedcd871428a3673ff40b86e458493f41c02b3f6fb101552c14097c0ea1f"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Neovim",
+   "page": "app/neovim.html",
+   "sha256": "c5d8ea1cbfa77b40b9d115cd4e2430e3767dc070f95bbd6e5faf950599e01b18"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Python",
+   "page": "app/python.html",
+   "sha256": "aa5e32981adae7fc83696c7c00881cfa158ea8be909a4d9a179974b63c337611"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Node.js",
+   "page": "app/node-js.html",
+   "sha256": "a4efde5988a3bd610c0a7d62478a6490714cf0632821998b649714d0b8990334"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Podman",
+   "page": "app/podman.html",
+   "sha256": "3052ab609b6af64130e554446ab6783b6b601580503154ec0c06a7005bde50ea"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "GPT4All",
+   "page": "app/gpt4all.html",
+   "sha256": "ebc5294b1895775eab23716bcd24753351ac0f62c195e7bfc751987cc23df475"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "InvokeAI",
+   "page": "app/invokeai.html",
+   "sha256": "4dda8654fa2db061bc27346bcf98bce7e8912054f619b65adac27683cedfe05a"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Whisper.cpp",
+   "page": "app/whisper-cpp.html",
+   "sha256": "37e59e64f9d303ab045bc15dbcc39e98c93cb1a2f5c1ec7ceadef73997d8ede8"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Fedora",
+   "page": "app/fedora.html",
+   "sha256": "3f08d07dbc245b66e11cea8471c12b0583e615a066b7c6ed1d0dad2c287aede1"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Debian",
+   "page": "app/debian.html",
+   "sha256": "8a76342ccf113d612f0aafeab5945daef11124f91bb413c0f1239f61ae090d87"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Pop!_OS",
+   "page": "app/pop-os.html",
+   "sha256": "0dff5eb5d140f14c93526f9c55b0135bdd54e3a362e881a27b04f84e4f2e6480"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "LineageOS",
+   "page": "app/lineageos.html",
+   "sha256": "d0d9437fb57394d672d7e66895a84578a42871b5530f26a94c82a721e759b61c"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Home Assistant",
+   "page": "app/home-assistant.html",
+   "sha256": "743d26a9026d0cacc2eb50ea37be890ebbc514cdc3de941420dc05bf4db462fa"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Immich",
+   "page": "app/immich.html",
+   "sha256": "15dac5372fb9ca03754c7df59dea4ca4ff6b518eaafcebc5f417447b6acabba9"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Pi-hole",
+   "page": "app/pi-hole.html",
+   "sha256": "1d2028ad316f67012022ece05a61d7b2092affc3069ad8fc671d535d1e009dbf"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Lemmy",
+   "page": "app/lemmy.html",
+   "sha256": "a748045e4b3e489e882f625eef5482d08efe9e82d3b337913fdb510ae726c7b0"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Telegram",
+   "page": "app/telegram.html",
+   "sha256": "4b8d3d2e5cf69a404b402f7c2205e3e99ca7459983e522b73601152efaeeba33"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Session",
+   "page": "app/session.html",
+   "sha256": "4d1b8700e606bc821d7dd7408b3f159f1d8e58f2b10ee39153f38336f6ff8e31"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Jitsi Meet",
+   "page": "app/jitsi-meet.html",
+   "sha256": "0c2b5c1c7984c3dc1b39f742db0cbf9b400d5447c6a6f4db2912187b6735ae3e"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Mattermost",
+   "page": "app/mattermost.html",
+   "sha256": "64a8ae13db44c8e939116d67c3e90db1aedfba28c8e7f17e7d7fbe7c664aaeb7"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "OpenStreetMap OsmAnd",
+   "page": "app/openstreetmap-osmand.html",
+   "sha256": "232b5ccbd653280d02bf8858a91f90a125378aa6c734982508c5c10618f5c871"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "CoMaps",
+   "page": "app/comaps.html",
+   "sha256": "44aa7877f5442906be2591d97f6b442ed18c62aa08d944fc00ce90b33f64b1ec"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Zotero",
+   "page": "app/zotero.html",
+   "sha256": "8e9483043ba24f5a75d95cfbcab83c5e6e6ff05dd7e5e5eacb9a0a63d1e68864"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Scribus",
+   "page": "app/scribus.html",
+   "sha256": "903dab21fc1f94a835f7e85a1900c668d5edb76ce3aa139d6195c72a0b81cff9"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Darktable",
+   "page": "app/darktable.html",
+   "sha256": "082386ef5ce1641ac0db2e91b8e5649e883fb64b3c96c9cd10add8603e27246b"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Shotcut",
+   "page": "app/shotcut.html",
+   "sha256": "c5d19360b77fb0de4a2c4e0a2bcc382683ab9dafcf7342a2f4493a4c6bc6a14a"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Ardour",
+   "page": "app/ardour.html",
+   "sha256": "7377b1eb637fb7c5171495cd032f5892338f7ecebd8b6f7196a7379dfbe33ca9"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Stable Diffusion WebUI",
+   "page": "app/stable-diffusion-webui.html",
+   "sha256": "8163af8e72bb757f37b315512a7aa003c208150c281d62b0e26c8bc02cb3211f"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Open WebUI",
+   "page": "app/open-webui.html",
+   "sha256": "405e9e813af5ebf431613470f62d159ff0f47cfee7e85472fad3e187fceebcc2"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "ComfyUI",
+   "page": "app/comfyui.html",
+   "sha256": "444d146392d1744fda838240f33da6e894ccd6f079d9f45ae3c6227d87f23d37"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "llama.cpp",
+   "page": "app/llama-cpp.html",
+   "sha256": "e4965cbd31f4d60fdab14ae68acdb6f6cffd93f80c28d5ff1f104b2ad2c07df6"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Whisper",
+   "page": "app/whisper.html",
+   "sha256": "b6c36271dfe2f36fa70344fb84bb6a0de1379655719c52718286783977590f58"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Tesseract",
+   "page": "app/tesseract.html",
+   "sha256": "c0f344b3efccfedb9814ed0a17c521520ad69ab850f7be2a13a177039d9674d4"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Upscayl",
+   "page": "app/upscayl.html",
+   "sha256": "c35c02ba6bfd6cc5460da48e25998af826586a40ffcef44cda3dff55c943f06c"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Aider",
+   "page": "app/aider.html",
+   "sha256": "65ea07bedc654bf8dfa11e7c8a49d97cb17ba01a0d88a096836b6a4e46e1c233"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "LocalAI",
+   "page": "app/localai.html",
+   "sha256": "425d13954c073e745c25fd4534f397c0daef639c9e2b63dcbf2b676c7379d8c5"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Continue",
+   "page": "app/continue.html",
+   "sha256": "6a5a610eceadd306d05c5cdf52f9850b58a9218ee47f33fd431261d79387f925"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "KoboldCpp",
+   "page": "app/koboldcpp.html",
+   "sha256": "1126e2e32c5cb8874bde09e327751ca2282c4368b8012e64189ed4c1300eb30b"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Piper",
+   "page": "app/piper.html",
+   "sha256": "c7a232ead8289fa6afeff63cd0bff850a3d7cf43683efab82da66615103aeaec"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "OpenShot",
+   "page": "app/openshot.html",
+   "sha256": "ada37b57d368f8feb1bc5996346a71131568bb56ed3e2d62a027575973c13692"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "KeePassDX",
+   "page": "app/keepassdx.html",
+   "sha256": "92487d5046efa4f5db3a14fb06f40e8a2a46a22049c5fef1c1e4648929bfe936"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "PeaZip",
+   "page": "app/peazip.html",
+   "sha256": "d1a8838e24aa1d8d0fd4bcf2b9747fd9b23420e2add799ce56d63dfc0e621291"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "FreeTube",
+   "page": "app/freetube.html",
+   "sha256": "5c01628bcd345307cc584d4a650c5f472de3236ab283355738664be67ae50960"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "0 A.D.",
+   "page": "app/0-ad.html",
+   "sha256": "9260c41bae74f00123a417a0140c158cfe0ee7447d9fecfbe03517f32a185b8f"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "2048 (Privacy Friendly)",
+   "page": "app/2048-privacy-friendly.html",
+   "sha256": "ec7c1dd7c5b9c4cf1ba6e2a7d1a20148d7425c26c7cadd07eba83112c16e85c1"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "AutoHotkey",
+   "page": "app/autohotkey.html",
+   "sha256": "2786f8e6f27e255e5fa4a6734283c47cc13f6a7e89406baf5d95d89915632603"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Battle for Wesnoth",
+   "page": "app/battle-for-wesnoth.html",
+   "sha256": "074bf6184b58db735c2d2bad80db54fee570ecb638e90b73e37d2e1c9f725c48"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Cataclysm: Dark Days Ahead",
+   "page": "app/cataclysm-dda.html",
+   "sha256": "6904f698ffcddd00f085195063f178662a45af70fbeb2a9a50196f00c31db392"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Curbox",
+   "page": "app/curbox.html",
+   "sha256": "8aea3d4d29eca828a0908ab7fb07597f7ea75f629d0a1f9a76afb628e602a19d"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "DetoxDroid",
+   "page": "app/detoxdroid.html",
+   "sha256": "83373cba26939a9a03d209153aebdf787eb6e2a3b325c962bf784be799920190"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "draw.io Desktop",
+   "page": "app/drawio-desktop.html",
+   "sha256": "bd26a5c3d5101ca735ad1801a68778f6a133ccccdb668ca8b1109ce622be70e7"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Dungeon Crawl Stone Soup",
+   "page": "app/dungeon-crawl-stone-soup.html",
+   "sha256": "452deec64698be3b4651f44675f2d6e3606db1e9e5dc73924f1b19e9143eb61d"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Endless Sky",
+   "page": "app/endless-sky.html",
+   "sha256": "2cc6e8eaa313ffbe127fab27115e7c2d1a7166655980f9e10c6eb5afdf872a2d"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Fossify File Manager",
+   "page": "app/fossify-file-manager.html",
+   "sha256": "373d63c98f148c6fc6e7e83bb647d9eaafc8b060934abcd80ef5caff97c8aa42"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "FreeCAD",
+   "page": "app/freecad.html",
+   "sha256": "ddb5f5bea413ca9375f1df14a1a7345f13f466b335fc821f3aeccd92c304c783"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Freeciv",
+   "page": "app/freeciv.html",
+   "sha256": "4a2876964fd068293dbe02fc05796041a753629c7a14e2f9856280ed6968282f"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Freedoom",
+   "page": "app/freedoom.html",
+   "sha256": "35147fa6b9234bf6393a1881644572811ec566a81978f412bc9518b44fa51bd4"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Goodtime",
+   "page": "app/goodtime.html",
+   "sha256": "44f5451ac94f573d9b8e359f7b8cee2e7ce45b515e692c796cc857436d2a4b5b"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Kvaesitso",
+   "page": "app/kvaesitso.html",
+   "sha256": "5dacb01ce686f328674a957f95e465972148a26787d236bcc05bcd521e2e0a78"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Luanti",
+   "page": "app/luanti.html",
+   "sha256": "979b2027aeccea34d267239e0306f630fe244f9e5333b1fd4fb4eed3b66b2713"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Markor",
+   "page": "app/markor.html",
+   "sha256": "f441d049acab9f4e33228420efcb85f2e23841921d48b0abd3187a4210c65c4d"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Mindustry",
+   "page": "app/mindustry.html",
+   "sha256": "fcff2e94e523f9f931e38334708b45397e68645987a10598411c7ba9d6daceea"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Node-RED",
+   "page": "app/node-red.html",
+   "sha256": "99da4433e8c0048fe45b30bfaed296fa3dac8d33e55acaa4d5f4d751aefc7108"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Notally",
+   "page": "app/notally.html",
+   "sha256": "1ccaa5edfcad6755d7fbc4f4441e50953a0da89463212d976a0f1c6dbf2b2e7d"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Obtainium",
+   "page": "app/obtainium.html",
+   "sha256": "161001f9467c7c0b3677caa292af1e009972c851b0538326b41d256138dd5c01"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Okular",
+   "page": "app/okular.html",
+   "sha256": "adb5949eda59ffde72da1ddc9af6a95facd6811594e39aa9013b7c8f76b6f21f"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "OpenRA",
+   "page": "app/openra.html",
+   "sha256": "114fc5bf8178b150f992b538480b6748d51cc1413985f9dd2cb26b075226ecb8"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "OpenTTD",
+   "page": "app/openttd.html",
+   "sha256": "1445c073e4e170cdd1555bf81c2123bfb36c958b932b74deb9a885c361bc62a2"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "PDF Arranger",
+   "page": "app/pdf-arranger.html",
+   "sha256": "309f34e54b521afa60e0deeb84773d81a0d74e059a63b099937773c99e96379f"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Pioneer",
+   "page": "app/pioneer-space-sim.html",
+   "sha256": "bde47d49c1c3a2d2516d03b8ba917127182fb2bd8f8955292d3646395f8a3d7a"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Proton VPN",
+   "page": "app/proton-vpn.html",
+   "sha256": "5eaff2180e60e16a70817c3d7ae54c57313c6d9d91a710fc76422131ebfba861"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Shattered Pixel Dungeon",
+   "page": "app/shattered-pixel-dungeon.html",
+   "sha256": "65890eab445d00c562967b6a3b88d28d010b21d6cbea67639b11cefd53a16783"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Simon Tatham's Puzzles",
+   "page": "app/simon-tatham-s-puzzles.html",
+   "sha256": "0d6a8613bedbf22f5199576a75a8c1692258fee465e462a55db982271eca2d5e"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "SimpleX Chat",
+   "page": "app/simplex-chat.html",
+   "sha256": "736a469875c73bce19725fcfaa0f821ca55da5a42e24bf320b9c499e8af5f7a4"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Stirling-PDF",
+   "page": "app/stirling-pdf.html",
+   "sha256": "b018a8a7cbe830586f0b645ec6f9aa0b7c05d0787eed5c9ebad01bc182527af4"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "SuperTuxKart",
+   "page": "app/supertuxkart.html",
+   "sha256": "7216a75e56ea894e568ec5ba3d4da4a9d2b0fc2e42b96296f4a4f4c975a5077d"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Tasks.org",
+   "page": "app/tasks-org.html",
+   "sha256": "210bc235b362249a73bde1d8104a8c1974d18eaf20cebc272f03817e2b6eb1c8"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Unciv",
+   "page": "app/unciv.html",
+   "sha256": "77c8333af4111a3ea4fb8b3164cb20c153c46d9d75886b6c995b24fcfb05d84b"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Vector Pinball",
+   "page": "app/vector-pinball.html",
+   "sha256": "78924fabda78ac03065d892c737b26b5d9d13fc7ba336b4c79de84c40458298b"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Warzone 2100",
+   "page": "app/warzone-2100.html",
+   "sha256": "e6fcb5527ce7ed67f205f957594e8022901121dd4a62d247df4ed880991c6e82"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Wattpad",
+   "page": "app/wattpad.html",
+   "sha256": "7f21bf9e693e813b8a1c0fa293d00baf33cf78583ab10e1542cd187d01fed578"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "واتساب بيزنس: إيه الفرق ومتى تحتاجه",
+   "page": "app/whatsapp-business.html",
+   "sha256": "67e62738a9abef94fe3a249e4d6de25cb1d80d149e031f39768036af04f66adb"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Widelands",
+   "page": "app/widelands.html",
+   "sha256": "7a663b06aec5edf55822afa1f5f08dd0cc210e411fc09de964349806ef606af8"
+  },
+  {
+   "catalog": "app/catalog.v2.json",
+   "name": "Xonotic",
+   "page": "app/xonotic.html",
+   "sha256": "47aeb1f0c85db2959e62944caa5cb382a67ccab2967cd83c87e1864e13a2e584"
+  }
+ ],
+ "note": "sha256 = بصمة سجل الأصل من catalog.json (JSON مرتّب المفاتيح). file_sha256 = بصمة بايتات الملف، للملفات المستضافة عندنا بس.",
+ "v": 1
+}
